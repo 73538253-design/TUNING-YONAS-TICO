@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TUNING YONAS TICO | Personalización y Estilo Automotriz</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <header>
+        <div class="main-header">
+            <div class="logo">TUNING YONAS TICO</div>
+            <nav class="main-nav" aria-label="Menú principal">
+                <a href="#inicio">Inicio</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="inicio" aria-labelledby="inicio-titulo" class="hero">
+            <h2 id="inicio-titulo">¡Bienvenido a TUNING YONAS TICO!</h2>
+            <p>Especialistas en personalización, estilo y mejora automotriz. Dale identidad única a tu vehículo.</p>
+            <button id="hero-btn">Cotiza tu Servicio</button>
+        </section>
+
+        <section id="servicios" aria-labelledby="servicios-titulo" class="servicios">
+            <h2 id="servicios-titulo">Nuestros Servicios</h2>
+            <div class="cards-container">
+                
+                <div class="card">
+                    <img src="img/ticorojo.jpg" alt="Auto tuning" class="service-icon">
+                    <h3>Personalización Exterior</h3>
+                    <p>Pintura, vinilos, aros y detalles únicos para que tu auto destaque.</p>
+                </div>
+                
+                <div class="card">
+                    <img src="img/ticoamarillo.jpg" alt="Interior tuning" class="service-icon">
+                    <h3>Mejora Interior</h3>
+                    <p>Tapicería, luces LED, sonido y confort a tu estilo.</p>
+                </div>
+                
+                <div class="card">
+                    <img src="img/ticoblanco.jpg" alt="Seguridad automotriz" class="service-icon">
+                    <h3>Seguridad y Tecnología</h3>
+                    <p>Sistemas modernos para mayor protección y rendimiento.</p>
+                </div>
+                
+            </div>
+        </section>
+
+        <section id="galeria" class="galeria">
+            <h2>Galería Tuning Tico</h2>
+            <div class="galeria-container">
+                <img src="img/foto1.jpg" alt="Auto tuning deportivo">
+                <img src="img/foto2.jpg" alt="Interior tuning personalizado">
+                <img src="img/foto3.jpg" alt="Luces LED tuning">
+                <img src="img/foto4.jpg" alt="Rines deportivos tuning">
+                <img src="img/foto5.jpg" alt="Sistema de audio tuning">
+                <img src="img/foto6.jpg" alt="Motor modificado tuning">
+                <img src="img/foto7.jpg" alt="Pintura personalizada tuning">
+                <img src="img/foto8.jpg" alt="Auto tuning nocturno">
+            </div>
+        </section>
+
+        <article>
+            <h2>GALERÍA DE VIDEOS</h2>
+
+            <video class="video-principal" controls>
+                <source src="videos/auto1.mp4" type="video/mp4">
+                Tu navegador no soporta video HTML5.
+            </video>
+
+            <div class="video-galeria-secundaria">
+                <video controls>
+                    <source src="videos/auto2.mp4" type="video/mp4">
+                </video>
+                <video controls>
+                    <source src="videos/auto3.mp4" type="video/mp4">
+                </video>
+                <video controls>
+                    <source src="videos/auto4.mp4" type="video/mp4">
+                </video>
+            </div>
+        </article>
+
+        <section id="contacto" aria-labelledby="contacto-titulo" class="contacto">
+            <h2 id="contacto-titulo">Solicita tu Cotización</h2>
+            <form class="contacto-form">
+                <label>Nombre: <input type="text" placeholder="Tu Nombre" required></label>
+                <label>Mensaje: <textarea placeholder="Describe el tuning que deseas" required></textarea></label>
+                <button type="submit" id="enviar-btn">Enviar Solicitud</button>
+            </form>
+            <div id="estado-envio" class="estado-envio"></div>
+            <script>
+  const form = document.querySelector('.contacto-form');
+  const estado = document.getElementById('estado-envio');
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault(); // evita recargar la página
+
+    estado.textContent = '✅ Mensaje enviado correctamente';
+    estado.style.color = 'green';
+    estado.style.marginTop = '10px';
+    estado.style.fontWeight = 'bold';
+
+    form.reset(); // limpia el formulario
+  });
+</script>
+
+        </section>
+
+        <aside aria-label="Información adicional o promociones">
+            <h3>Promociones</h3>
+            <p>10% de descuento en tu primer servicio de tuning.</p>
+        </aside>
+
+        <!-- SECCIÓN DE MARCA -->
+        <section id="marca-personal"> 
+            <h1 class="nombre">TUNING YONAS TICO</h1>
+            <h3 class="slogan">"Estilo, potencia y personalidad en cada detalle"</h3> 
+            <div class="card-identidad"> 
+                <img src="img/yonas.jpg" class="foto-identidad" alt="Foto del fundador"> 
+                <p class="descripcion"> 
+                    Somos TUNING YONAS TICO, apasionados por la personalización automotriz. Transformamos vehículos en verdaderas obras de arte sobre ruedas.
+                </p> 
+            </div> 
+        </section> 
+
+    </main>
+
+    <!-- BOTÓN FLOTANTE WHATSAPP -->
+    <a href="https://wa.me/51932072212" class="whatsapp-float" target="_blank" aria-label="WhatsApp Tuning Yonas Tico">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </a>
+    <!-- BOTONES FLOTANTES REDES SOCIALES -->
+<div class="social-float">
+
+    <!-- WHATSAPP (ya lo tienes, lo dejo intacto) -->
+    <a href="https://wa.me/51932072212" class="whatsapp-float" target="_blank" aria-label="WhatsApp Tuning Yonas Tico">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </a>
+
+    <!-- FACEBOOK -->
+    <a href="https://www.facebook.com/" class="facebook-float" target="_blank" aria-label="Facebook Tuning Yonas Tico">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook">
+    </a>
+
+    <!-- INSTAGRAM -->
+    <a href="https://www.instagram.com/" class="instagram-float" target="_blank" aria-label="Instagram Tuning Yonas Tico">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram">
+    </a>
+
+    <!-- TIKTOK -->
+    <a href="https://www.tiktok.com/" class="tiktok-float" target="_blank" aria-label="TikTok Tuning Yonas Tico">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/TikTok_logo.svg" alt="TikTok">
+    </a>
+
+</div>
+
+    <!-- BOTÓN VOLVER AL INICIO -->
+<div class="volver-inicio">
+    <a href="#inicio" class="btn-volver">Volver al Inicio</a>
+</div>
+
+
+</body>
+</html>
